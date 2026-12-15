@@ -1,1 +1,0 @@
-# frigga-product-management-internship
